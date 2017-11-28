@@ -15,8 +15,6 @@ Lee, R.F., R. E. Abbott, H. A. Knox, and A. Pancha, 2014, Seasonal Changes in H/
 
 McNamara, D.E., Stephenson, W.J., Odum, J.K., et al., 2014, Site response in the eastern United States: A comparison of Vs30 measurements with estimates from horizontal:vertical spectral ratios, in Geological Society of America Special Papers, published online September 30, 2014;doi:10.1130/2015.2509(04). https://profile.usgs.gov/myscience/upload_folder/ci2014Oct0210281844121McNamara-2015.2509_04.pdf
 
-McNamara D.E., C.R. Hutt, L.S. Gee, H.M. Benz, and R.P. Buland, 2009, A method to establish seismic noise baselines for automated station assessment, Seismological Research Letters Jul 2009, 80 (4) 628-637; DOI: 10.1785/gssrl.80.4.628. http://srl.geoscienceworld.org/content/gssrl/80/4/628.full.pdf
-
 SESAME, 2004, Guidelines for the implementation of the H/V spectral ratio technique on ambient vibrations: measurements, processing and interpretation. European Commission – Research General Directorate Project No. EVG1-CT-2000-00026. ftp://ftp.geo.uib.no/pub/seismo/SOFTWARE/SESAME/USER-GUIDELINES/SESAME-HV-User-Guidelines.pdf
 
 
