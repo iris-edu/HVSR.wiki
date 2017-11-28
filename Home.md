@@ -9,7 +9,7 @@ Estimate of natural frequency of the deposits obtained by HVSR technique also ha
 The HVSR package provides a set of tools to compute and plot HVSR curves using combination of IRIS's MUSTANG (http://service.iris.edu/mustang/) noise-psd web service (returns Power Spectral Density estimates for seismic channels) and MUSTANG’s noise-pdf web service (returns Probability Density Functions for seismic channels). The package also adopts SESAME** 2004 guidelines for automated identification of potential HVSR’s peaks corresponding to the fundamental natural frequency (f0) of the deposits.
 
 
-## References
+### References
 
 Lee, R.F., R. E. Abbott, H. A. Knox, and A. Pancha, 2014, Seasonal Changes in H/V Spectral Ratio at High Latitude Seismic Stations, Abstract S41A-4438 presented at 2014 Fall Meeting, AGU, San Francisco, Calif., 15-19 Dec. http://adsabs.harvard.edu/abs/2014AGUFM.S41A4438L
 
