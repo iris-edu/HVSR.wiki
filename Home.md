@@ -15,7 +15,7 @@ The HVSR package provides a set of tools to compute and plot HVSR curves using c
 ***
 
 
-* * Vs30 is the time-weighted average shear-wave velocity between 0 and 30-meters depth and is in wide-spread use for characterizing site response for earthquake resistant design of buildings and large structures.
+ * Vs30 is the time-weighted average shear-wave velocity between 0 and 30-meters depth and is in wide-spread use for characterizing site response for earthquake resistant design of buildings and large structures.
 
-* ** European Site EffectS assessment using AMbient Excitations
+ ** European Site EffectS assessment using AMbient Excitations
 
