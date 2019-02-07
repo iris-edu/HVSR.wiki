@@ -1,6 +1,6 @@
 The horizontal to vertical spectral ratio (HVSR) of ambient noise provides information on the fundamental natural frequency of the local sediments when there is a large acoustic impedance contrast between sediments and underlying rocks. 
 
-The HVSR curve, computed for a seismic station, in effect represents station’s site response and may contain peaks at resonant frequencies associated with local sediments. For stations at high-latitudes (like TA stations in Alaska) these HVSR peaks may be affected by seasonal temperature variations due to impedance contrasts between frozen and thawed ground (Lee et al., 2004). 
+The HVSR curve, computed for a seismic station, in effect represents station’s site response and may contain peaks at resonant frequencies associated with local sediments. For stations at high-latitudes (like TA stations in Alaska) these HVSR peaks may be affected by seasonal temperature variations due to impedance contrasts between frozen and thawed ground (Lee et al., 2014). 
 
 Estimate of natural frequency of the deposits obtained by HVSR technique also has engineering applications. McNamara et al. (2014) computed HVSR peak frequencies for 218 seismic stations in the eastern US and demonstrated that HVSR can be used as a proxy to estimate Vs30* in eastern US. 
 
